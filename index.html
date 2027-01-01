@@ -1,0 +1,25 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 Progress Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>2027 Year in Progress</h1>
+
+    <form id="goal-form">
+      <input type="text" id="goal-title" placeholder="Goal (e.g., Books Read)" required />
+      <input type="number" id="goal-target" placeholder="Yearly Target (e.g., 24)" min="1" required />
+      <button type="submit">Add Goal</button>
+    </form>
+
+    <div id="goals-list"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
